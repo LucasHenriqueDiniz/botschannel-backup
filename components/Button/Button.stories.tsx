@@ -8,3 +8,12 @@ export default {
 
 // Aqui você define uma "story" para o botão padrão
 export const Primary = () => <Button>Button</Button>
+export const Secondary = () => (
+  <Button
+    buttonProps={{
+      variant: "solid",
+    }}
+  >
+    Button
+  </Button>
+)
