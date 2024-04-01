@@ -1,4 +1,4 @@
-import { Button } from "components/Button/Button"
+import Button from "components/Button/Button"
 import MainCard from "components/Card/Card"
 import { ComparePlans, PlansContainer } from "components/Plans/Plans"
 import ScrollConversation from "components/ScrollConversation"
@@ -89,8 +89,13 @@ export default function Web() {
       <section className="max-w-screen min-h-screen w-full overflow-hidden bg-[var(--color-quinary)] dark:bg-[var(--color-background)]">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
           <Title text="Help customers instantly  with Bots Channel" />
-          <Button href={""}>Start today for FREE</Button>
-          <Button href={""}>
+          <Button
+            buttonProps={{ variant: "solid", size: "lg" }}
+            className="bg-[var(--color-primary)] p-8 text-xl text-white"
+          >
+            Start today for FREE
+          </Button>
+          <Button buttonProps={{ variant: "ghost", size: "md" }} className="flex items-center space-x-2">
             <CiPlay1 />
             View a demo
           </Button>
