@@ -1,6 +1,6 @@
 "use client"
-import { Spacer, Divider, Link, Button } from "@nextui-org/react"
-import { FaFacebookSquare, FaTwitterSquare, FaLinkedin } from "react-icons/fa"
+import { Button, Divider, Link } from "@nextui-org/react"
+import { FaFacebookSquare, FaLinkedin, FaTwitterSquare } from "react-icons/fa"
 
 const SocialMediaButton = ({ href, children }: { href: string; children: React.ReactNode }) => {
   return (

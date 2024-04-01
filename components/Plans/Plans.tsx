@@ -8,6 +8,7 @@ import {
   CardFooter,
   CardHeader,
   Divider,
+  getKeyValue,
   Table,
   TableBody,
   TableCell,
@@ -15,12 +16,11 @@ import {
   TableHeader,
   TableRow,
   Tooltip,
-  getKeyValue,
 } from "@nextui-org/react"
 import Image from "next/image"
-import { Business, Free, Professional, Starter } from "public/plans"
 import { CiCircleCheck } from "react-icons/ci"
 import { IoIosArrowForward } from "react-icons/io"
+import { Business, Free, Professional, Starter } from "public/plans"
 
 interface feature {
   feature: string
@@ -92,7 +92,7 @@ const plans = [
     title: "PROFESSIONAL",
     description: "Powerhouse Solution for Growing Businesses",
     image: <Image src={Professional} alt="Professional" height={125} />,
-    priceAnual: 8250, // Assuming annual price is 12 * monthly price
+    priceAnual: 8250, // Assuming annual price is 12 * monthly price - 1 month free
     priceMounthly: 750,
     instalationPrice: 350,
     features: [
@@ -241,7 +241,7 @@ const PlanCard = ({
       </CardBody>
       <CardFooter className="flex w-full flex-col items-center justify-center space-y-6 bg-white p-6 dark:bg-[var(--color-background)]">
         <ul className="mb-4 h-full text-gray-500 dark:text-gray-400">
-          {title != "FREE" ? (
+          {title !== "FREE" ? (
             <li className="flex items-center justify-start space-x-2 font-semibold dark:text-white">
               <CiCircleCheck className="min-w-[20px] max-w-[20px] text-[var(--color-primary)]" />
               <div>All features from the previous plan</div>

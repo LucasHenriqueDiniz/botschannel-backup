@@ -1,6 +1,5 @@
 "use client"
-import { Button, Card, CardBody, CardFooter, Image } from "@nextui-org/react"
-import { BsDot } from "react-icons/bs"
+import { Button, Card, CardBody, CardFooter } from "@nextui-org/react"
 import { CiCircleCheck } from "react-icons/ci"
 
 interface PlanCardProps {
@@ -16,7 +15,7 @@ const MainCard = ({ title, features, call, icon }: PlanCardProps) => {
       shadow="sm"
       isPressable
       onPress={() => console.log("item pressed")}
-      className="transform space-y-8 bg-white p-8 transition
+      className="space-y-8 bg-white p-8 transition
       duration-300 ease-in-out hover:-translate-y-2 hover:scale-105 hover:text-blue-950 hover:shadow-lg dark:bg-[var(--color-background)] dark:text-white
       "
     >

@@ -1,18 +1,18 @@
 "use client"
 import {
+  Button,
+  Link,
   Navbar,
   NavbarBrand,
   NavbarContent,
   NavbarItem,
-  NavbarMenuToggle,
   NavbarMenu,
   NavbarMenuItem,
-  Link,
-  Button,
+  NavbarMenuToggle,
 } from "@nextui-org/react"
-import Logo from "../../public/logo/bots-channel-logo.svg"
 import Image from "next/image"
 import { useState } from "react"
+import Logo from "../../public/logo/bots-channel-logo.svg"
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)

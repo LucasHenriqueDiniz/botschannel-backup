@@ -1,6 +1,6 @@
 "use client"
 import { Avatar } from "@nextui-org/react"
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useState } from "react"
 import Logo from "../../public/logo/bots-channel-logo.svg"
 import "./scrollConversation.css"
 
@@ -29,25 +29,15 @@ const ScrollConversationCard = ({ card }: cardProps) => {
 
 const Chat = ({
   messages,
-  activeSection,
   setActiveSection,
   selectedMessage,
   setSelectedMessage,
 }: {
   messages: messageType[]
-  activeSection: string
   selectedMessage: messageType | null
   setActiveSection: (section: string) => void
   setSelectedMessage: (message: messageType | null) => void
 }) => {
-  const chatEndRef = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    if (chatEndRef.current) {
-      chatEndRef.current.scrollIntoView({ behavior: "smooth" })
-    }
-  }, [messages])
-
   useEffect(() => {
     if (selectedMessage) {
       // scroll to selected message
@@ -63,12 +53,11 @@ const Chat = ({
         }
       }
     }
-  }, [selectedMessage])
+  }, [selectedMessage, setSelectedMessage, messages]) // Add dependencies
 
   const handleScroll = (e: React.UIEvent<HTMLDivElement>) => {
     if (selectedMessage) return
-
-    const scrollTop = e.currentTarget.scrollTop
+    // const scrollTop = e.currentTarget.scrollTop
     const messageElements = Array.from(e.currentTarget.children) as HTMLElement[]
     const visibleMessageSections = messageElements
       .map((element: HTMLElement) => {
@@ -79,14 +68,18 @@ const Chat = ({
         }
       })
       .filter(({ visible }) => visible)
-    if (visibleMessageSections && visibleMessageSections[0] != undefined) {
+    if (visibleMessageSections && visibleMessageSections[0] !== undefined) {
       const activeSection = visibleMessageSections[0].section
       setActiveSection(activeSection || "")
     }
+    e.stopPropagation()
   }
 
   return (
-    <div className="flex h-[60vh] w-[450px] flex-col items-center rounded-lg border-2 border-blue-500 bg-blue-400 text-white shadow-lg">
+    <div
+      onScroll={(e) => e.stopPropagation()}
+      className="flex h-[70vh] w-[450px] flex-col items-center rounded-lg border-2 border-blue-500 bg-blue-400 text-white shadow-lg"
+    >
       <div className="flex w-full items-center justify-center gap-2 rounded-t-lg bg-white p-4">
         <Avatar className="min-w-[40px] max-w-[40px]" name="Bots Channel" src={Logo} />
         <div className="flex w-full flex-col">
@@ -112,7 +105,6 @@ const Chat = ({
             </div>
           </div>
         ))}
-        <div ref={chatEndRef}></div>
       </div>
       <div className="mt-1 flex w-full items-center justify-center">
         <input
@@ -135,7 +127,7 @@ const Chat = ({
 
 const ScrollConversation = () => {
   const [activeSection, setActiveSection] = useState<string>("Engage")
-  const [messages, setMessages] = useState<messageType[]>([
+  const [messages, _] = useState<messageType[]>([
     { text: "Hello!", isUser: false, section: "Engage" },
     { text: "Welcome to our website. How can I assist you today?", isUser: false, section: "Engage" },
     { text: "I'm interested in your products. Can you tell me more about them?", isUser: true, section: "Engage" },
@@ -235,7 +227,6 @@ const ScrollConversation = () => {
         <div className="flex w-full items-center justify-center gap-2">
           <Chat
             messages={messages}
-            activeSection={activeSection}
             selectedMessage={selectedMessage}
             setActiveSection={setActiveSection}
             setSelectedMessage={setselectedMessage}
