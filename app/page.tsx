@@ -1,3 +1,7 @@
+import { Metadata } from "next"
+import Image from "next/image"
+import { CiPlay1 } from "react-icons/ci"
+import { PiLifebuoyDuotone, PiMegaphoneSimpleDuotone, PiMoneyDuotone } from "react-icons/pi"
 import Button from "components/Button/Button"
 import MainCard from "components/Card/Card"
 import { ComparePlans, PlansContainer } from "components/Plans/Plans"
@@ -6,10 +10,6 @@ import SubTitle from "components/Text/Subtitle"
 import Title from "components/Text/Title"
 import Ondulado from "components/Wave/Ondulado"
 import Wave from "components/Wave/Wave"
-import { Metadata } from "next"
-import Image from "next/image"
-import { CiPlay1 } from "react-icons/ci"
-import { PiLifebuoyDuotone, PiMegaphoneSimpleDuotone, PiMoneyDuotone } from "react-icons/pi"
 import Placeholder from "../public/apps/placeholder.svg"
 
 export const metadata: Metadata = {
