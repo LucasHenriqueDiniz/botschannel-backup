@@ -1,19 +1,84 @@
-import { Metadata } from "next"
 import { Button } from "components/Button/Button"
-import { LP_GRID_ITEMS } from "lp-items"
+import SubTitle from "components/Text/Subtitle"
+import Title from "components/Text/Title"
+import Ondulado from "components/Wave/Ondulado"
+import Wave from "components/Wave/Wave"
+import { Metadata } from "next"
+import { CiPlay1 } from "react-icons/ci"
+import { PiLifebuoyDuotone, PiMegaphoneSimpleDuotone, PiMoneyDuotone } from "react-icons/pi"
+import Placeholder from "../public/apps/placeholder.svg"
+import FloatingApps from "components/FloatingApp/FloatingApp"
+import MainCard from "components/Card/Card"
+import { ComparePlans, PlansContainer } from "components/Plans/Plans"
+import ScrollConversation from "components/ScrollConversation"
+import Image from "next/image"
 
 export const metadata: Metadata = {
-  title: "Next.js Enterprise Boilerplate",
+  metadataBase: new URL("https://www.botschannel.com/"),
+  title: "Bots Channel",
+  description: "Help customers instantly with Bots Channel",
+  keywords: [
+    "chatbot",
+    "customer support",
+    "sales",
+    "education",
+    "resources",
+    "company",
+    "marketing",
+    "solutions",
+    "product",
+    "chatbot academy",
+    "blog",
+    "chatbot best practices",
+    "api",
+    "developers",
+    "help center",
+    "visual builder",
+    "dynamic responses",
+    "artificial intelligence",
+    "analytics",
+    "marketing",
+    "customer support",
+    "sales",
+    "education",
+    "about us",
+    "partner program",
+    "press",
+    "careers",
+    "livechat incubator",
+    "start today for free",
+    "get started",
+    "facebook",
+    "twitter",
+    "linkedin",
+    "cookies policy",
+    "privacy policy",
+    "chatbot codeless",
+    "free chatbot",
+    "chatbot free",
+  ],
   twitter: {
     card: "summary_large_image",
-  },
-  openGraph: {
-    url: "https://next-enterprise.vercel.app/",
+    site: "https://www.botschannel.com/",
+    creator: "@botschannel",
+    title: "Bots Channel - Help customers instantly with Bots Channel",
+    description: "Help customers instantly with Bots Channel",
     images: [
       {
         width: 1200,
         height: 630,
-        url: "https://raw.githubusercontent.com/Blazity/next-enterprise/main/.github/assets/project-logo.png",
+        url: "public/metadata/OpenGraph.webp",
+      },
+    ],
+  },
+  openGraph: {
+    url: "https://www.botschannel.com/",
+    title: "Bots Channel - Help customers instantly with Bots Channel",
+    images: [
+      {
+        width: 1200,
+        height: 630,
+        url: "public/metadata/OpenGraph.webp",
       },
     ],
   },
@@ -22,43 +87,93 @@ export const metadata: Metadata = {
 export default function Web() {
   return (
     <>
-      <section className="bg-white dark:bg-gray-900">
-        <div className="mx-auto grid max-w-screen-xl px-4 py-8 text-center lg:py-16">
-          <div className="mx-auto place-self-center">
-            <h1 className="mb-4 max-w-2xl text-4xl font-extrabold leading-none tracking-tight dark:text-white md:text-5xl xl:text-6xl">
-              Next.js Enterprise Boilerplate
-            </h1>
-            <p className="mb-6 max-w-2xl font-light text-gray-500 dark:text-gray-400 md:text-lg lg:mb-8 lg:text-xl">
-              Jumpstart your enterprise project with our feature-packed, high-performance Next.js boilerplate!
-              Experience rapid UI development, AI-powered code reviews, and an extensive suite of tools for a smooth and
-              enjoyable development process.
-            </p>
-            <Button href="https://github.com/Blazity/next-enterprise" className="mr-3">
-              Get started
-            </Button>
-            <Button
-              href="https://vercel.com/new/git/external?repository-url=https://github.com/Blazity/next-enterprise"
-              intent="secondary"
-            >
-              Deploy Now
-            </Button>
+      <section className="max-w-screen min-h-screen w-full overflow-hidden bg-[var(--color-quinary)] dark:bg-[var(--color-background)]">
+        <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
+          <Title text="Help customers instantly  with Bots Channel" />
+          <Button href={""}>Start today for FREE</Button>
+          <Button href={""}>
+            <CiPlay1 />
+            View a demo
+          </Button>
+        </div>
+        <Wave cor1="var(--color-tertiary)" cor2="var(--color-quaternary)" />
+        <div className="max-w-screen flex min-h-screen flex-col bg-[var(--color-tertiary)] pb-8">
+          <div className="container mx-auto mb-8 flex flex-col items-center justify-center space-y-8">
+            <Title
+              text="Transforme suas conversa 
+            em vendas"
+            />
+            <SubTitle
+              text="Centralize seu time comercial e ganhe eficiência com 
+            chatbot de primeiro contato, distribuição automática de potenciais clientes"
+            />
+          </div>
+          <div className="container mx-auto mb-6">
+            <ScrollConversation />
           </div>
         </div>
-      </section>
-      <section className="bg-white dark:bg-gray-900">
-        <div className="mx-auto max-w-screen-xl px-4 py-8 sm:py-16 lg:px-6">
-          <div className="justify-center space-y-8 md:grid md:grid-cols-2 md:gap-12 md:space-y-0 lg:grid-cols-3">
-            {LP_GRID_ITEMS.map((singleItem) => (
-              <div key={singleItem.title} className="flex flex-col items-center justify-center text-center">
-                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-primary-100 p-1.5 text-blue-700 dark:bg-primary-900 lg:h-12 lg:w-12">
-                  {singleItem.icon}
-                </div>
-                <h3 className="mb-2 text-xl font-bold dark:text-white">{singleItem.title}</h3>
-                <p className="text-gray-500 dark:text-gray-400">{singleItem.description}</p>
-              </div>
-            ))}
-          </div>
+        <Ondulado color="var(--color-tertiary)" />
+        <div className="container mx-auto flex h-screen flex-col items-center justify-center space-y-8 py-20">
+          <Title text="Integrate with your favorite apps" />
+          <SubTitle text="We offer support to integrate with the most popular apps like Shopify, Slack, and more." />
+          <Image src={Placeholder} alt="Placeholder" />
         </div>
+        <Ondulado color="var(--color-tertiary)" rotate />
+        <section className="min-h-screen w-full bg-[var(--color-tertiary)] dark:bg-[var(--color-background)]">
+          <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
+            <Title text="Cover all customer journey touchpoints automatically" />
+            <SubTitle text="Now your customer relations can focus on optimization, scale up through automation, and manage top-tier clients." />
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+              <MainCard
+                title="Support"
+                features={[
+                  "Resolve customers' problems",
+                  "Answer common questions with a virtual agent",
+                  "Create support tickets",
+                  "Send links to help center articles or other educational content",
+                  "Transfer to live agents",
+                ]}
+                call="Hire Bots Channel as a Support Agent"
+                icon={<PiLifebuoyDuotone />}
+              />
+              <MainCard
+                title="Sales"
+                features={[
+                  "Initiate conversations proactively with greetings",
+                  "Educate about products and services",
+                  "Collect leads and pass them to email marketing lists",
+                  "Launch AI bots on landing pages to boost conversion",
+                  "Transfer to live agents",
+                ]}
+                call="High Bots Channel as a Sales Agent"
+                icon={<PiMegaphoneSimpleDuotone />}
+              />
+              <MainCard
+                title="Marketing"
+                features={[
+                  "Qualify and segment leads",
+                  "Create personalized sales offers",
+                  "Pass leads to CRM",
+                  "Transfer qualified chats to sales representatives",
+                  "Schedule meetings",
+                ]}
+                call="Hire Bots Channel as a Marketing Agent"
+                icon={<PiMoneyDuotone />}
+              />
+            </div>
+          </div>
+        </section>
+        <Ondulado color="var(--color-tertiary)" bgColor="var(--color-background)" />
+        <section className="blob-container min-h-screen w-full bg-[var(--color-primary)] dark:bg-[var(--color-background)]">
+          <div className="blob" />
+          <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
+            <Title text="Find the plan that fits your company the best" />
+            <SubTitle text="Tudo que voce precisa para tornar a experiencia da sua empresa unica por um preço em conta" />
+            <PlansContainer />
+            <ComparePlans />
+          </div>
+        </section>
+        <Wave cor2="var(--color-quaternary)" cor1="var(--color-quinary)" reflect bgColor="var(--color-background)" />
       </section>
     </>
   )
