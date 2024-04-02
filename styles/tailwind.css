@@ -13,6 +13,8 @@
   --color-hover: #253745;
   --color-hover-secondary: #4a5c6a;
   --color-highlight: #ffa500;
+  --color-highlight-secondary: #ff8c00;
+  --color-highlight-hover: #ff8c006a;
   --color-text: #ccd0cf;
   --color-text-secondary: #9ba8ab;
 }

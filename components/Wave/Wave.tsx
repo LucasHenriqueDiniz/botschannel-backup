@@ -12,7 +12,7 @@ const Wave = ({
   bgColor?: string
 }) => {
   return (
-    <div className="min-w-screen relative flex h-[200px] flex-col items-center justify-center overflow-hidden">
+    <div className="min-w-screen relative flex h-[200px] w-full flex-col items-center justify-center overflow-hidden">
       <div className="pointer-events-none absolute top-0 h-full w-full overflow-hidden">
         <svg
           preserveAspectRatio="none"

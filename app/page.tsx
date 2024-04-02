@@ -88,7 +88,9 @@ export default function Web() {
     <>
       <section className="max-w-screen min-h-screen w-full overflow-hidden bg-[var(--color-quinary)] dark:bg-[var(--color-background)]">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
-          <Title text="Help customers instantly  with Bots Channel" />
+          <Title>
+            Help customers instantly <br /> with Bots Channel
+          </Title>
           <Button
             buttonProps={{ variant: "solid", size: "lg" }}
             className="bg-[var(--color-primary)] p-8 text-xl text-white"
@@ -103,14 +105,15 @@ export default function Web() {
         <Wave cor1="var(--color-tertiary)" cor2="var(--color-quaternary)" />
         <div className="max-w-screen flex min-h-screen flex-col bg-[var(--color-tertiary)] pb-8">
           <div className="container mx-auto mb-8 flex flex-col items-center justify-center space-y-8">
-            <Title
-              text="Transforme suas conversa 
-            em vendas"
-            />
-            <SubTitle
-              text="Centralize seu time comercial e ganhe eficiência com 
-            chatbot de primeiro contato, distribuição automática de potenciais clientes"
-            />
+            <Title>
+              Transforme suas conversa
+              <br />
+              em vendas
+            </Title>
+            <SubTitle>
+              Centralize seu time comercial e ganhe eficiência com <br />
+              chatbot de primeiro contato, distribuição automática de potenciais clientes
+            </SubTitle>
           </div>
           <div className="container mx-auto mb-6">
             <ScrollConversation />
@@ -118,15 +121,18 @@ export default function Web() {
         </div>
         <Ondulado color="var(--color-tertiary)" />
         <div className="container mx-auto flex h-screen flex-col items-center justify-center space-y-8 py-20">
-          <Title text="Integrate with your favorite apps" />
-          <SubTitle text="We offer support to integrate with the most popular apps like Shopify, Slack, and more." />
+          <Title>Integrate with your favorite apps</Title>
+          <SubTitle>We offer support to integrate with the most popular apps like Shopify, Slack, and more.</SubTitle>
           <Image src={Placeholder} alt="Placeholder" />
         </div>
         <Ondulado color="var(--color-tertiary)" rotate />
         <section className="min-h-screen w-full bg-[var(--color-tertiary)] dark:bg-[var(--color-background)]">
           <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
-            <Title text="Cover all customer journey touchpoints automatically" />
-            <SubTitle text="Now your customer relations can focus on optimization, scale up through automation, and manage top-tier clients." />
+            <Title>Cover all customer journey touchpoints automatically</Title>
+            <SubTitle>
+              Now your customer relations can focus on optimization, scale up through automation, and manage top-tier
+              clients.
+            </SubTitle>
             <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
               <MainCard
                 title="Support"
@@ -171,13 +177,17 @@ export default function Web() {
         <section className="blob-container min-h-screen w-full bg-[var(--color-primary)] dark:bg-[var(--color-background)]">
           <div className="blob" />
           <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
-            <Title text="Find the plan that fits your company the best" />
-            <SubTitle text="Tudo que voce precisa para tornar a experiencia da sua empresa unica por um preço em conta" />
+            <Title>
+              Find the plan that fits
+              <br /> your company the best
+            </Title>
+            <SubTitle>
+              Tudo que voce precisa para tornar a experiencia da sua empresa unica por um preço em conta
+            </SubTitle>
             <PlansContainer />
             <ComparePlans />
           </div>
         </section>
-        <Wave cor2="var(--color-quaternary)" cor1="var(--color-quinary)" reflect bgColor="var(--color-background)" />
       </section>
     </>
   )

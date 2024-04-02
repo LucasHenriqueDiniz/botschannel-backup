@@ -274,7 +274,7 @@ const PlanCard = ({
 
 export const PlansContainer = () => {
   return (
-    <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+    <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4" id="plans-container">
       {plans.map((plan, index) => (
         <PlanCard key={index} {...plan} />
       ))}
@@ -282,7 +282,7 @@ export const PlansContainer = () => {
   )
 }
 
-export const ComparePlans = () => {
+export const ComparePlans = ({ defaultOpen = false }: { defaultOpen?: boolean }) => {
   const columns = [
     { key: "feature", label: "Feature" },
     { key: "free", label: "Free" },
@@ -307,7 +307,7 @@ export const ComparePlans = () => {
   ]
 
   return (
-    <Accordion variant="shadow">
+    <Accordion variant="shadow" defaultExpandedKeys={defaultOpen ? ["1"] : []}>
       <AccordionItem key="1" aria-label="Compare Plans" title="Compare Plans">
         <Table aria-label="Compare Plans" removeWrapper className="mb-4">
           <TableHeader>
