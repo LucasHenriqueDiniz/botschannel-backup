@@ -1,8 +1,8 @@
 "use client"
+import { motion } from "framer-motion"
+import { useState } from "react"
 import { Button } from "@nextui-org/react"
 import LinhaOndulada from "components/Wave/LinhaOndulada"
-import { motion } from "framer-motion"
-import React, { useState } from "react"
 import { IoIosArrowDown } from "react-icons/io"
 
 const FAQ = () => {

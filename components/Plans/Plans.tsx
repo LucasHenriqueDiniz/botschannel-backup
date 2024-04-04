@@ -43,7 +43,7 @@ const plans = [
   {
     title: "FREE",
     description: "Get Started with Powerful Automation",
-    image: <Image src={Free} alt="Free" height={125} />,
+    image: <Image src={Free} alt="Free" height={125} quality={100} />,
     priceAnual: 0,
     priceMounthly: 0,
     instalationPrice: 350,
@@ -67,7 +67,7 @@ const plans = [
   {
     title: "STARTER",
     description: "Scale Up Your Customer Support",
-    image: <Image src={Starter} alt="Starter" height={125} />,
+    image: <Image src={Starter} alt="Starter" height={125} quality={100} />,
     priceAnual: 2750, // Assuming annual price is 12 * monthly price
     priceMounthly: 250,
     instalationPrice: 350,
@@ -91,7 +91,7 @@ const plans = [
   {
     title: "PROFESSIONAL",
     description: "Powerhouse Solution for Growing Businesses",
-    image: <Image src={Professional} alt="Professional" height={125} />,
+    image: <Image src={Professional} alt="Professional" height={125} quality={100} />,
     priceAnual: 8250, // Assuming annual price is 12 * monthly price - 1 month free
     priceMounthly: 750,
     instalationPrice: 350,
@@ -115,7 +115,7 @@ const plans = [
   {
     title: "BUSINESS",
     description: "High-Volume Support for Enterprise Needs",
-    image: <Image src={Business} alt="Business" height={125} />,
+    image: <Image src={Business} alt="Business" height={125} quality={100} />,
     priceAnual: null, // Price on request
     priceMounthly: null, // Price on request
     instalationPrice: null, // Price on request'
@@ -269,6 +269,26 @@ const PlanCard = ({
         </ul>
       </CardFooter>
     </Card>
+  )
+}
+
+export const OnlyFreePlanCard = () => {
+  return (
+    <>
+      {plans[0] && (
+        <PlanCard
+          title={plans[0].title}
+          description={plans[0].description}
+          image={plans[0].image}
+          priceAnual={plans[0].priceAnual}
+          priceMounthly={plans[0].priceMounthly}
+          instalationPrice={plans[0].instalationPrice}
+          features={plans[0].features}
+          mostPopular={plans[0].mostPopular}
+          enterprice={plans[0].enterprice}
+        />
+      )}
+    </>
   )
 }
 

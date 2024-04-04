@@ -42,15 +42,15 @@ const AppIcon = ({ app }: { app: AppType }) => {
 }
 
 const AppList = ({ apps }: { apps: AppType[] }) => {
-  const numCols = 3
-  const numRows = Math.ceil(apps.length / numCols)
-  const rowHeight = `calc(100% / ${numRows})`
+  // const numCols = 3
+  // const numRows = Math.ceil(apps.length / numCols)
+  // const rowHeight = `calc(100% / ${numRows})`
 
   return (
     <div className="relative h-full w-full p-4">
       {apps.map((app, index) => {
-        const row = Math.floor(index / numCols)
-        const col = index % numCols
+        // const row = Math.floor(index / numCols)
+        // const col = index % numCols
 
         return <AppIcon key={app.id} app={app} />
       })}

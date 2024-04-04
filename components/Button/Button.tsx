@@ -1,21 +1,22 @@
 "use client"
-import { Button as NextButton, ButtonProps as NextButtonProps } from "@nextui-org/react"
+import { Link, Button as NextButton, ButtonProps as NextButtonProps } from "@nextui-org/react"
 
 interface ButtonProps {
   children: React.ReactNode
   buttonProps?: NextButtonProps
   className?: string
-  onClick?: () => void
 }
 
-const Button = ({ children, buttonProps, className, onClick }: ButtonProps) => {
-  if (buttonProps && buttonProps.onClick) {
-    buttonProps.onClick = onClick
-  }
+const Button = ({ children, className, ...buttonProps }: ButtonProps & NextButtonProps) => {
   return (
-    <NextButton {...buttonProps} className={className} onClick={onClick ? onClick : () => {}}>
-      {children}
-    </NextButton>
+    <>
+      {/* FInd a way to use the href from the btn */}
+      <Link href={buttonProps.href ?? "#"}>
+        <NextButton {...buttonProps} className={className} onClick={() => console.log(buttonProps.href)}>
+          {children}
+        </NextButton>
+      </Link>
+    </>
   )
 }
 

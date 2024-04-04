@@ -1,5 +1,6 @@
 "use client"
 import {
+  getKeyValue,
   Table,
   TableBody,
   TableCell,
@@ -7,11 +8,10 @@ import {
   TableHeader,
   TableRow,
   Tooltip,
-  getKeyValue,
 } from "@nextui-org/react"
+import { FaCheck } from "react-icons/fa"
 import { IoIosInformationCircleOutline } from "react-icons/io"
 import { DetailedPlanTableColumns, DetailedPlanTableRows } from "./tablesContent"
-import { FaCheck } from "react-icons/fa"
 
 interface DetailedPlanTableProps {
   columns: DetailedPlanTableColumns[]

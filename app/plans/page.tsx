@@ -2,15 +2,14 @@ import { Avatar, AvatarGroup, Button, Link, Spacer } from "@nextui-org/react"
 import { PlansContainer } from "components/Plans/Plans"
 import SubTitle from "components/Text/Subtitle"
 import Title from "components/Text/Title"
+import LinhaOndulada from "components/Wave/LinhaOndulada"
 import Ondulado from "components/Wave/Ondulado"
-import links from "public/links"
+import businessBot from "public/avatars/business-bot.webp"
+import normalBot from "public/avatars/normal-bot.webp"
 import { IoIosArrowForward } from "react-icons/io"
 import DetailedPlanTable from "./components/DetailedPlanTable"
 import FAQ from "./components/FAQ"
-import Image from "next/image"
-import businessBot from "public/avatars/business-bot.webp"
-import normalBot from "public/avatars/normal-bot.webp"
-
+import StartTrialButton from "./components/StartTrialButton"
 import {
   AnalyticsRows,
   DefaultColumns,
@@ -20,8 +19,7 @@ import {
   ProductEducationAndSupportRows,
   SecurityAndComplianceRows,
 } from "./components/tablesContent"
-import StartTrialButton from "./components/StartTrialButton"
-import LinhaOndulada from "components/Wave/LinhaOndulada"
+import links from "public/links"
 
 const PricingPage = () => {
   return (

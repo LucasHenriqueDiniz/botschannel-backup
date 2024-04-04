@@ -4,16 +4,23 @@ const Wave = ({
   rotate,
   reflect,
   bgColor,
+  className,
+  waveContainerId,
 }: {
   cor1: string
   cor2: string
   rotate?: boolean
   reflect?: boolean
   bgColor?: string
+  className?: string
+  waveContainerId?: string
 }) => {
   return (
-    <div className="min-w-screen relative flex h-[200px] w-full flex-col items-center justify-center overflow-hidden">
-      <div className="pointer-events-none absolute top-0 h-full w-full overflow-hidden">
+    <div className={`min-w-screen relative flex h-[200px] w-full overflow-hidden ${className ?? ""}`}>
+      <div
+        className="pointer-events-none absolute top-0 h-full w-full overflow-hidden"
+        id={waveContainerId ?? "wave-container"}
+      >
         <svg
           preserveAspectRatio="none"
           viewBox="0 0 2000 217"

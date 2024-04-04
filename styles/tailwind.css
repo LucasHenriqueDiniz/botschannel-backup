@@ -4,12 +4,14 @@
 
 * {
   --color-primary: #06141b;
+  --color-primary-50: #06141b80;
   --color-secondary: #11212d;
   --color-tertiary: #253745;
   --color-quaternary: #4a5c6a;
   --color-quinary: #9ba8ab;
   --color-senary: #ccd0cf;
   --color-background: #06141b;
+  --color-background-50: #06141b80;
   --color-hover: #253745;
   --color-hover-secondary: #4a5c6a;
   --color-highlight: #ffa500;
@@ -17,6 +19,10 @@
   --color-highlight-hover: #ff8c006a;
   --color-text: #ccd0cf;
   --color-text-secondary: #9ba8ab;
+  --color-title: #ffa500;
+  --color-title-secondary: #ff8c00;
+  --color-title-simple: #ccd0cf;
+  --color-title-simple-secondary: #9ba8ab;
 }
 
 html {

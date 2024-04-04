@@ -8,6 +8,7 @@ import { ComparePlans, PlansContainer } from "components/Plans/Plans"
 import ScrollConversation from "components/ScrollConversation"
 import SubTitle from "components/Text/Subtitle"
 import Title from "components/Text/Title"
+import Timer from "components/Timer"
 import Ondulado from "components/Wave/Ondulado"
 import Wave from "components/Wave/Wave"
 import Placeholder from "../public/apps/placeholder.svg"
@@ -87,24 +88,36 @@ export default function Web() {
   return (
     <>
       <section className="max-w-screen min-h-screen w-full overflow-hidden bg-[var(--color-quinary)] dark:bg-[var(--color-background)]">
-        <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
+        <div className="container mx-auto flex flex-col items-center justify-center space-y-6 py-20">
           <Title>
             Help customers instantly <br /> with Bots Channel
           </Title>
-          <Button
-            buttonProps={{ variant: "solid", size: "lg" }}
-            className="bg-[var(--color-primary)] p-8 text-xl text-white"
-          >
-            Start today for FREE
-          </Button>
-          <Button buttonProps={{ variant: "ghost", size: "md" }} className="flex items-center space-x-2">
-            <CiPlay1 />
-            View a demo
-          </Button>
+          <div className="flex items-center space-x-2">
+            <span className="w-12 border-b-1 border-[var(--color-primary-50)]" />
+            <span className="text-center text-xl font-light text-[var(--color-primary)]">Full release coming soon</span>
+            <span className="w-12 border-b-1 border-[var(--color-primary-50)]" />
+          </div>
+          <Timer />
+          <div className="flex flex-col items-center justify-center space-y-3">
+            <Button variant="solid" size="lg" className="bg-[var(--color-primary)] p-8 text-xl text-white">
+              Join the waitlist
+            </Button>
+            <div className="flex items-center text-lg font-light text-white">
+              <div className="flex items-center space-x-2">
+                <span className="w-12 border-b-1 border-[var(--color-primary-50)]" />
+                <span className="color-[var(--color-primary)]">OR</span>
+                <span className="w-12 border-b-1 border-[var(--color-primary-50)]" />
+              </div>
+            </div>
+            <Button variant="ghost" size="md" href="/chatbot-demo" className="flex items-center space-x-2">
+              <CiPlay1 />
+              View a demo
+            </Button>
+          </div>
         </div>
         <Wave cor1="var(--color-tertiary)" cor2="var(--color-quaternary)" />
         <div className="max-w-screen flex min-h-screen flex-col bg-[var(--color-tertiary)] pb-8">
-          <div className="container mx-auto mb-8 flex flex-col items-center justify-center space-y-8">
+          <div className="container mx-auto mb-8 flex flex-col items-center justify-center space-y-8" id="resources">
             <Title>
               Transforme suas conversa
               <br />
@@ -121,7 +134,7 @@ export default function Web() {
         </div>
         <Ondulado color="var(--color-tertiary)" />
         <div className="container mx-auto flex h-screen flex-col items-center justify-center space-y-8 py-20">
-          <Title>Integrate with your favorite apps</Title>
+          <Title id="integrations">Integrate with your favorite apps</Title>
           <SubTitle>We offer support to integrate with the most popular apps like Shopify, Slack, and more.</SubTitle>
           <Image src={Placeholder} alt="Placeholder" />
         </div>
@@ -177,7 +190,7 @@ export default function Web() {
         <section className="blob-container min-h-screen w-full bg-[var(--color-primary)] dark:bg-[var(--color-background)]">
           <div className="blob" />
           <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
-            <Title>
+            <Title mode="highlight">
               Find the plan that fits
               <br /> your company the best
             </Title>

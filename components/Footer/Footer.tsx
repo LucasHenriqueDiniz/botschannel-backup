@@ -1,11 +1,11 @@
 "use client"
 import { Button, Divider, Link, Tooltip } from "@nextui-org/react"
-import links from "public/links"
 import Image from "next/image"
-import Icon from "public/icon/logo-outline.webp"
 import { RxDiscordLogo } from "react-icons/rx"
 import { SlSocialGithub, SlSocialLinkedin } from "react-icons/sl"
 import Wave from "components/Wave/Wave"
+import Icon from "public/icon/logo-outline.webp"
+import links from "public/links"
 
 const SocialMediaButton = ({
   href,
@@ -45,7 +45,7 @@ const Footer = () => {
 
   return (
     <>
-      <Wave cor2="var(--color-quaternary)" cor1="var(--color-quinary)" reflect bgColor="var(--color-background)" />
+      <Wave cor2="var(--color-quaternary)" cor1="var(--color-quinary)" reflect waveContainerId="footer" />
 
       <footer className="bg-[var(--color-quinary)] p-6 pt-0 text-gray-700 dark:text-gray-300">
         <div className="container mx-auto">
@@ -53,7 +53,7 @@ const Footer = () => {
             <div className="flex flex-col items-start justify-start gap-2">
               <h4 className="mb-2 text-lg font-bold">Product</h4>
               <Link href="/plans">Pricing</Link>
-              <Link href="/product" onClick={handleClick}>
+              <Link href="/chatbot-demo" onClick={handleClick}>
                 Product Demo
               </Link>
               <Link href="/product">Visual Builder</Link>
@@ -78,7 +78,11 @@ const Footer = () => {
               <Link isDisabled href="/solutions">
                 Sales
               </Link>
-              <Link href="/solutions">Education</Link>
+              <Tooltip content="In development" placement="top">
+                <Link className="cursor-not-allowed" href="#">
+                  Education
+                </Link>
+              </Tooltip>
             </div>
             <div className="flex flex-col items-start justify-start gap-2">
               <h4 className="mb-2 text-lg font-bold">Resources</h4>
@@ -96,14 +100,22 @@ const Footer = () => {
             </div>
             <div className="flex flex-col items-start justify-start gap-2">
               <h4 className="mb-2 text-lg font-bold">Company</h4>
-              <Link href="/company">About Us</Link>
+              <Tooltip content="In development" placement="top">
+                <Link className="cursor-not-allowed" href="#">
+                  About Us
+                </Link>
+              </Tooltip>
               <Link isDisabled href="/company">
                 Partner Program
               </Link>
               <Link isDisabled href="/company">
                 Press
               </Link>
-              <Link href="/company">Careers</Link>
+              <Tooltip content="In development" placement="top">
+                <Link className="cursor-not-allowed" href="#">
+                  Careers
+                </Link>
+              </Tooltip>
               <Link isDisabled href="/company">
                 LiveChat Incubator
               </Link>
