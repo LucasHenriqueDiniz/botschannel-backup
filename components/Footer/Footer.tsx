@@ -86,8 +86,12 @@ const Footer = () => {
             </div>
             <div className="flex flex-col items-start justify-start gap-2">
               <h4 className="mb-2 text-lg font-bold">Resources</h4>
-              <Link isDisabled href="/resources">Centro de ajuda</Link>
-              <Link isDisabled href="/resources">API & Desenvolvedores</Link>
+              <Link isDisabled href="/resources">
+                Centro de ajuda
+              </Link>
+              <Link isDisabled href="/resources">
+                API & Desenvolvedores
+              </Link>
               <Link isDisabled href="/resources">
                 Chatbot Academy
               </Link>
@@ -148,14 +152,14 @@ const Footer = () => {
           <div className="space-y-2 text-sm font-light">
             <p className=" font-normal">© {GetCurrentYear} Bots Channel. Todos os Direitos Reservados.</p>
             <p>
-  Utilizamos cookies e tecnologias semelhantes para aprimorar suas interações com nosso site e Serviços,
-  inclusive quando você entra em contato conosco pelo chat. Isso inclui análise de tráfego, entrega de conteúdo personalizado
-  e suporte aos nossos esforços de marketing. Ao acessar nosso site, interagir com nossos Serviços,
-  você concorda em nos permitir e permitir que nossos parceiros usem cookies e tecnologias relacionadas em seu computador ou dispositivos.
-  Clique na Política de Cookies para verificar como você pode controlar o uso de cookies por meio do seu dispositivo. Para
-  entender como processamos seus dados, inclusive por meio de cookies, e interações conosco, por favor, leia nossa
-  Política de Privacidade.
-</p>
+              Utilizamos cookies e tecnologias semelhantes para aprimorar suas interações com nosso site e Serviços,
+              inclusive quando você entra em contato conosco pelo chat. Isso inclui análise de tráfego, entrega de
+              conteúdo personalizado e suporte aos nossos esforços de marketing. Ao acessar nosso site, interagir com
+              nossos Serviços, você concorda em nos permitir e permitir que nossos parceiros usem cookies e tecnologias
+              relacionadas em seu computador ou dispositivos. Clique na Política de Cookies para verificar como você
+              pode controlar o uso de cookies por meio do seu dispositivo. Para entender como processamos seus dados,
+              inclusive por meio de cookies, e interações conosco, por favor, leia nossa Política de Privacidade.
+            </p>
           </div>
         </div>
       </footer>

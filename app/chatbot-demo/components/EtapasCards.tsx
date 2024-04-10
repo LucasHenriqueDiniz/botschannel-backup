@@ -18,7 +18,7 @@ const EtapasCards = () => {
           <Image src={BusinessRobot.src} alt="Business Robot" width={200} height={200} className="mb-4" />
 
           <Button
-          as={Link}
+            as={Link}
             variant="solid"
             className="bg-[var(--color-primary)] text-white hover:scale-105"
             size="lg"
@@ -37,7 +37,13 @@ const EtapasCards = () => {
             empresa.
           </p>
           <Image src={contactUsImage2.src} alt="Contact Us" width={400} height={400} className="mb-4" />
-          <Button as={Link} variant="solid" className="bg-[var(--color-highlight)] hover:scale-105" size="lg" href="/plans">
+          <Button
+            as={Link}
+            variant="solid"
+            className="bg-[var(--color-highlight)] hover:scale-105"
+            size="lg"
+            href="/plans"
+          >
             Fale conosco
           </Button>
         </Card>

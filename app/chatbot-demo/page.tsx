@@ -30,7 +30,9 @@ const ChatBotDemo = () => {
       <section className="max-w-screen w-full overflow-hidden">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-8 pb-10 pt-20">
           <Title>Por que escolher o Bots Channel?</Title>
-          <SubTitle mode="main">Comece sua avaliação gratuita hoje e veja como o Bots Channel pode ajudar você a crescer.</SubTitle>
+          <SubTitle mode="main">
+            Comece sua avaliação gratuita hoje e veja como o Bots Channel pode ajudar você a crescer.
+          </SubTitle>
         </div>
         <WhyUs />
       </section>

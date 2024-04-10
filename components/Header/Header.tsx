@@ -41,7 +41,6 @@ const Header = () => {
     }
   }
 
-
   const menuItems = [
     { name: "Planos", href: "/plans" }, // Assuming /plans exists
     { name: "Produtos", href: "/chatbot-demo" }, // all product pages
@@ -65,11 +64,15 @@ const Header = () => {
 
       <NavbarContent className="hidden gap-4 sm:flex" justify="center">
         {headerItems.map((item, index) => (
-          <NavbarItem key={`${item.name}-${index}`} >
+          <NavbarItem key={`${item.name}-${index}`}>
             {item.roll ? (
-              <Link isDisabled={item.disabled ?? false}  
-              className={`${item.disabled ? ' cursor-not-allowed' : ' cursor-pointer'}`}
-              onClick={() => rollToItem(item.name.toLowerCase())}>{item.name}</Link>
+              <Link
+                isDisabled={item.disabled ?? false}
+                className={`${item.disabled ? " cursor-not-allowed" : " cursor-pointer"}`}
+                onClick={() => rollToItem(item.name.toLowerCase())}
+              >
+                {item.name}
+              </Link>
             ) : (
               <Link isDisabled={item.disabled ?? false} href={item.href}>
                 {item.name}
@@ -81,9 +84,9 @@ const Header = () => {
       <NavbarContent justify="end">
         <NavbarItem>
           <Link href="/contact">
-          <Button variant="solid" className="bg-[var(--color-highlight)] hover:text-white" size="lg">
-            Entrar em contato
-          </Button>
+            <Button variant="solid" className="bg-[var(--color-highlight)] hover:text-white" size="lg">
+              Entrar em contato
+            </Button>
           </Link>
         </NavbarItem>
       </NavbarContent>

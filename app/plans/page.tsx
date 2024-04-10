@@ -27,8 +27,8 @@ const PricingPage = () => {
       <div className="blob" />
       <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
         <Title mode="highlight">
-        Preços personalizados para suas metas <br /> feitos sob medida para você
-                </Title>
+          Preços personalizados para suas metas <br /> feitos sob medida para você
+        </Title>
         <SubTitle>
           Teste o Bots Channel <strong>gratuitamente</strong> com nosso plano gratuito. <br /> Escolha o plano que
           melhor se adapta às suas necessidades.
@@ -49,8 +49,7 @@ const PricingPage = () => {
           rows={ProductEducationAndSupportRows}
           title="Educação do Produto & Suporte"
         />
-        <DetailedPlanTable columns={DefaultColumns} rows={SecurityAndComplianceRows} 
-        title="Segurança & Conformidade" />
+        <DetailedPlanTable columns={DefaultColumns} rows={SecurityAndComplianceRows} title="Segurança & Conformidade" />
         <LinhaOndulada color="var(--color-highlight)" />
 
         <Title mode="dark">Perguntas Frequentemente Perguntadas</Title>
@@ -64,7 +63,8 @@ const PricingPage = () => {
           </AvatarGroup>
           <h3 className="text-5xl font-bold text-white">Continua com dúvidas?</h3>
           <p className="text-center text-2xl font-extralight text-white">
-            Entre em contato com os especialistas da BotsChannel<br /> para obter suas perguntas respondidas.
+            Entre em contato com os especialistas da BotsChannel
+            <br /> para obter suas perguntas respondidas.
           </p>
           <Button
             href={links.contact}

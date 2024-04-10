@@ -54,7 +54,8 @@ const plans = [
       },
       {
         feature: "Análises Básicas",
-        description: "Acompanhe métricas chave como volume de chat e engajamento do usuário para melhorar sua estratégia.",
+        description:
+          "Acompanhe métricas chave como volume de chat e engajamento do usuário para melhorar sua estratégia.",
       },
       {
         feature: "Suporte Multicanal Limitado",
@@ -78,7 +79,8 @@ const plans = [
       },
       {
         feature: "Análises Avançadas",
-        description: "Obtenha insights mais profundos sobre o comportamento do cliente com relatórios detalhados e visualização de dados.",
+        description:
+          "Obtenha insights mais profundos sobre o comportamento do cliente com relatórios detalhados e visualização de dados.",
       },
       {
         feature: "Roteamento e Automação de Chat",
@@ -98,7 +100,8 @@ const plans = [
     features: [
       {
         feature: "Chatbots Customizáveis",
-        description: "Crie chatbots adaptados às suas necessidades para responder perguntas frequentes, capturar leads e qualificar prospectos.",
+        description:
+          "Crie chatbots adaptados às suas necessidades para responder perguntas frequentes, capturar leads e qualificar prospectos.",
       },
       {
         feature: "Integrações & APIs",
@@ -154,8 +157,7 @@ const PlanCard = ({
       isPressable
       onClick={() => {
         window.parent.location.href = "/contact"
-      } }
-
+      }}
       className={`overflow-visible bg-white transition 
       duration-300 ease-in-out hover:-translate-y-2 hover:scale-105 hover:text-blue-950 hover:shadow-lg dark:bg-[var(--color-background)] dark:text-white
       ${mostPopular && "border-2 border-[var(--color-highlight)] dark:border-[var(--dark-color-primary)]"} `}
@@ -184,19 +186,14 @@ const PlanCard = ({
         <div className="flex h-[175px] flex-col items-center justify-center space-y-2 px-4">
           {enterprise ? (
             <>
-              <Button
-                href="/contact"
-                as={"a"}
-                className="w-full text-lg"
-                variant="bordered"
-              >
+              <Button href="/contact" as={"a"} className="w-full text-lg" variant="bordered">
                 Entre em contato
               </Button>
 
               <div className="flex items-center justify-center text-center">
                 <div className="text-md font-bold dark:text-white">Preço fixo por contrato com pagamento anual</div>
               </div>
-                
+
               <Button
                 href="/contact"
                 as={"a"}
@@ -306,12 +303,12 @@ export const PlansContainer = () => {
 
 export const ComparePlans = ({ defaultOpen = false }: { defaultOpen?: boolean }) => {
   const columns = [
-      { key: "feature", label: "Recursos" },
-      { key: "free", label: "Grátis" },
-      { key: "starter", label: "Inicial" },
-      { key: "professional", label: "Profissional" },
-      { key: "business", label: "Corporativo" },
-    ]
+    { key: "feature", label: "Recursos" },
+    { key: "free", label: "Grátis" },
+    { key: "starter", label: "Inicial" },
+    { key: "professional", label: "Profissional" },
+    { key: "business", label: "Corporativo" },
+  ]
 
   const rows = [
     { key: "1", feature: "Atendimento Automatizado", free: "✓", starter: "✓", professional: "✓", business: "✓" },
@@ -322,38 +319,50 @@ export const ComparePlans = ({ defaultOpen = false }: { defaultOpen?: boolean })
     { key: "6", feature: "Roteamento e Automação de Chat", free: "✗", starter: "✓", professional: "✓", business: "✓" },
     { key: "7", feature: "Chatbots Personalizados", free: "✗", starter: "✗", professional: "✓", business: "✓" },
     { key: "8", feature: "Integrações & APIs", free: "✗", starter: "✗", professional: "✓", business: "✓" },
-    { key: "9", feature: "Segurança e Conformidade Avançadas", free: "✗", starter: "✗", professional: "✓", business: "✓" },
-    { key: "10", feature: "Gerenciamento de Conta Dedicado", free: "✗", starter: "✗", professional: "✗", business: "✓" },
+    {
+      key: "9",
+      feature: "Segurança e Conformidade Avançadas",
+      free: "✗",
+      starter: "✗",
+      professional: "✓",
+      business: "✓",
+    },
+    {
+      key: "10",
+      feature: "Gerenciamento de Conta Dedicado",
+      free: "✗",
+      starter: "✗",
+      professional: "✗",
+      business: "✓",
+    },
   ]
 
   return (
     <>
-    <Accordion variant="shadow" defaultExpandedKeys={defaultOpen ? ["1"] : []}>
-      <AccordionItem key="1" aria-label="Compare os Planos" title="Compare os Planos">
-        <Table aria-label="Compare Plans" removeWrapper className="mb-4">
-          <TableHeader>
-            {columns.map((column) => (
-              <TableColumn key={column.key}>{column.label}</TableColumn>
-            ))}
-          </TableHeader>
-          <TableBody>
-            {rows.map((row) => (
-              <TableRow className="hover:bg-gray-100 dark:hover:bg-gray-800 " key={row.key}>
-                {(columnKey) => <TableCell>{getKeyValue(row, columnKey)}</TableCell>}
-              </TableRow>
-            ))}
-          </TableBody>
-        </Table>
-      </AccordionItem>
-    </Accordion>
-     <div className="flex items-center justify-center space-x-2">
-      <span className="text-lg font-light text-[var(--color-highlight)]">
-      Quer saber mais sobre os planos? 
-      </span>
-      <Button href="/contact"  
-      variant="solid"
-      size="lg" className="text-[var(--color-primary)]">Veja mais detalhes</Button>
-    </div>
+      <Accordion variant="shadow" defaultExpandedKeys={defaultOpen ? ["1"] : []}>
+        <AccordionItem key="1" aria-label="Compare os Planos" title="Compare os Planos">
+          <Table aria-label="Compare Plans" removeWrapper className="mb-4">
+            <TableHeader>
+              {columns.map((column) => (
+                <TableColumn key={column.key}>{column.label}</TableColumn>
+              ))}
+            </TableHeader>
+            <TableBody>
+              {rows.map((row) => (
+                <TableRow className="hover:bg-gray-100 dark:hover:bg-gray-800 " key={row.key}>
+                  {(columnKey) => <TableCell>{getKeyValue(row, columnKey)}</TableCell>}
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </AccordionItem>
+      </Accordion>
+      <div className="flex items-center justify-center space-x-2">
+        <span className="text-lg font-light text-[var(--color-highlight)]">Quer saber mais sobre os planos?</span>
+        <Button href="/contact" variant="solid" size="lg" className="text-[var(--color-primary)]">
+          Veja mais detalhes
+        </Button>
+      </div>
     </>
   )
 }

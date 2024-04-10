@@ -90,9 +90,7 @@ export default function Web() {
     <>
       <section className="max-w-screen min-h-screen w-full overflow-hidden bg-[var(--color-quinary)] dark:bg-[var(--color-background)]">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-6 py-20">
-          <Title>
-            Ajude seus clientes instantaneamente com Bots Channel
-          </Title>
+          <Title>Ajude seus clientes instantaneamente com Bots Channel</Title>
           <div className="flex items-center space-x-2">
             <span className="w-12 border-b-1 border-[var(--color-primary-50)]" />
             <span className="text-center text-xl font-light text-[var(--color-primary)]">Lançamento em</span>
@@ -100,8 +98,13 @@ export default function Web() {
           </div>
           <Timer />
           <div className="flex flex-col items-center justify-center space-y-3">
-            
-            <Button as={Link} href="/contact" variant="solid" size="lg" className="bg-[var(--color-primary)] p-8 text-xl text-white">
+            <Button
+              as={Link}
+              href="/contact"
+              variant="solid"
+              size="lg"
+              className="bg-[var(--color-primary)] p-8 text-xl text-white"
+            >
               Entre na lista de espera
             </Button>
             <div className="flex items-center text-lg font-light text-white">
@@ -137,7 +140,9 @@ export default function Web() {
         <Ondulado color="var(--color-tertiary)" />
         <div className="container mx-auto flex h-screen flex-col items-center justify-center space-y-8 py-20">
           <Title id="integrations">Integre com as ferramentas que você já usa</Title>
-          <SubTitle>Nós oferecemos suporte para integração com as ferramentas mais populares como Shopify, Slack e mais.</SubTitle>
+          <SubTitle>
+            Nós oferecemos suporte para integração com as ferramentas mais populares como Shopify, Slack e mais.
+          </SubTitle>
           <Image src={Placeholder} alt="Placeholder" />
         </div>
         <Ondulado color="var(--color-tertiary)" rotate />

@@ -75,7 +75,8 @@ export const FundamentalsRows: DetailedPlanTableRows[] = [
     starter: "Básico",
     professional: "Avançado",
     business: "Personalizado",
-    description: "Modelos de chatbot são chatbots pré-construídos que podem ser personalizados e implantados rapidamente.",
+    description:
+      "Modelos de chatbot são chatbots pré-construídos que podem ser personalizados e implantados rapidamente.",
   },
   {
     key: "Fundamentals5",
@@ -105,7 +106,8 @@ export const IntegrationsRows: DetailedPlanTableRows[] = [
     starter: true,
     professional: true,
     business: true,
-    description: "O widget de chat é uma interface de chat ao vivo que permite que os usuários interajam com o chatbot.",
+    description:
+      "O widget de chat é uma interface de chat ao vivo que permite que os usuários interajam com o chatbot.",
   },
   {
     key: "Integrations2",
@@ -123,7 +125,8 @@ export const IntegrationsRows: DetailedPlanTableRows[] = [
     starter: true,
     professional: true,
     business: true,
-    description: "A integração do Facebook Messenger permite que os usuários interajam com o chatbot através do Facebook Messenger.",
+    description:
+      "A integração do Facebook Messenger permite que os usuários interajam com o chatbot através do Facebook Messenger.",
   },
   {
     key: "Integrations4",
@@ -190,7 +193,8 @@ export const AnalyticsRows: DetailedPlanTableRows[] = [
     starter: true,
     professional: true,
     business: true,
-    description: "As métricas de retenção de usuários fornecem insights sobre a taxa de engajamento e retenção de usuários.",
+    description:
+      "As métricas de retenção de usuários fornecem insights sobre a taxa de engajamento e retenção de usuários.",
   },
   {
     key: "Analytics5",
@@ -199,7 +203,8 @@ export const AnalyticsRows: DetailedPlanTableRows[] = [
     starter: false,
     professional: true,
     business: true,
-    description: "As métricas de satisfação do usuário fornecem insights sobre o feedback e os níveis de satisfação do usuário.",
+    description:
+      "As métricas de satisfação do usuário fornecem insights sobre o feedback e os níveis de satisfação do usuário.",
   },
   {
     key: "Analytics6",
@@ -218,7 +223,8 @@ export const AnalyticsRows: DetailedPlanTableRows[] = [
     starter: false,
     professional: false,
     business: true,
-    description: "Relatórios personalizados fornecem insights e análises personalizadas com base em seus requisitos específicos.",
+    description:
+      "Relatórios personalizados fornecem insights e análises personalizadas com base em seus requisitos específicos.",
   },
 ]
 
@@ -230,7 +236,8 @@ export const ProductEducationAndSupportRows: DetailedPlanTableRows[] = [
     starter: true,
     professional: true,
     business: true,
-    description: "A base de conhecimento é um repositório de artigos, guias e tutoriais para ajudar os usuários a começar.",
+    description:
+      "A base de conhecimento é um repositório de artigos, guias e tutoriais para ajudar os usuários a começar.",
   },
   {
     key: "ProductEducationAndSupport2",
@@ -266,7 +273,8 @@ export const ProductEducationAndSupportRows: DetailedPlanTableRows[] = [
     starter: false,
     professional: true,
     business: true,
-    description: "A manutenção do chatbot inclui atualizações regulares, correções de bugs e otimizações de desempenho.",
+    description:
+      "A manutenção do chatbot inclui atualizações regulares, correções de bugs e otimizações de desempenho.",
   },
   {
     key: "ProductEducationAndSupport6",
@@ -297,7 +305,8 @@ export const SecurityAndComplianceRows: DetailedPlanTableRows[] = [
     starter: true,
     professional: true,
     business: true,
-    description: "A criptografia de dados garante que todos os dados transmitidos e armazenados pelo chatbot sejam seguros.",
+    description:
+      "A criptografia de dados garante que todos os dados transmitidos e armazenados pelo chatbot sejam seguros.",
   },
   {
     key: "SecurityAndCompliance2",
@@ -334,7 +343,8 @@ export const SecurityAndComplianceRows: DetailedPlanTableRows[] = [
     starter: false,
     professional: true,
     business: true,
-    description: "Certificações de segurança garantem que o chatbot atenda aos mais altos padrões de segurança e privacidade.",
+    description:
+      "Certificações de segurança garantem que o chatbot atenda aos mais altos padrões de segurança e privacidade.",
   },
   {
     key: "SecurityAndCompliance6",
@@ -343,7 +353,8 @@ export const SecurityAndComplianceRows: DetailedPlanTableRows[] = [
     starter: false,
     professional: true,
     business: true,
-    description: "Políticas de privacidade claras e transparentes garantem que os usuários saibam como seus dados são usados e protegidos.",
+    description:
+      "Políticas de privacidade claras e transparentes garantem que os usuários saibam como seus dados são usados e protegidos.",
   },
   {
     key: "SecurityAndCompliance7",
@@ -352,6 +363,7 @@ export const SecurityAndComplianceRows: DetailedPlanTableRows[] = [
     starter: false,
     professional: false,
     business: true,
-    description: "Contratos de nível de serviço garantem que o chatbot atenda aos mais altos padrões de desempenho e disponibilidade.",
+    description:
+      "Contratos de nível de serviço garantem que o chatbot atenda aos mais altos padrões de desempenho e disponibilidade.",
   },
 ]

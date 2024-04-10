@@ -103,7 +103,7 @@ const ScrollConversation = () => {
       timestamp: "12:13 PM",
       id: "Convert-14",
     },
-  ]);
+  ])
 
   const cards = [
     {
@@ -130,7 +130,7 @@ const ScrollConversation = () => {
       text: "Feche o negócio abordando objeções e fornecendo ofertas personalizadas. Garanta uma transição suave de prospecto para cliente.",
       active: activeSection === "Convert",
     },
-  ];
+  ]
 
   const findFirstMessageSection = (section: string) => {
     return messages.find((message) => message.id.startsWith(section))
