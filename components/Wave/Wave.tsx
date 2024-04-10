@@ -16,7 +16,7 @@ const Wave = ({
   waveContainerId?: string
 }) => {
   return (
-    <div className={`min-w-screen relative flex h-[200px] w-full overflow-hidden ${className ?? ""}`}>
+    <div className={`min-w-screen relative flex h-[100px] w-full overflow-hidden ${className ?? ""}`}>
       <div
         className="pointer-events-none absolute top-0 h-full w-full overflow-hidden"
         id={waveContainerId ?? "wave-container"}

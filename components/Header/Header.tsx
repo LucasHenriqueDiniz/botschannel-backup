@@ -18,10 +18,10 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const headerItems = [
-    { name: "Pricing", href: "/plans" }, // Assuming /plans exists
-    { name: "Product", href: "/chatbot-demo" }, // all product pages
-    { name: "Integrations", href: "#", roll: true }, // all integrations pages
-    { name: "Resources", href: "#", roll: true, disabled: true }, // all resources pages
+    { name: "Planos", href: "/plans" }, // Assuming /plans exists
+    { name: "Produtos", href: "/chatbot-demo" }, // all product pages
+    { name: "Integrações", href: "#", roll: true }, // all integrations pages
+    { name: "Recursos", href: "#", roll: true, disabled: true }, // all resources pages
   ]
 
   function rollToItem(ID: string) {
@@ -41,16 +41,12 @@ const Header = () => {
     }
   }
 
+
   const menuItems = [
-    { name: "Profile", href: "#" },
-    { name: "Dashboard", href: "#" },
-    { name: "Activity", href: "#" },
-    { name: "Analytics", href: "#" },
-    { name: "System", href: "#" },
-    { name: "Deployments", href: "#" },
-    { name: "My Settings", href: "#" },
-    { name: "Team Settings", href: "#" },
-    { name: "Help & Feedback", href: "#" },
+    { name: "Planos", href: "/plans" }, // Assuming /plans exists
+    { name: "Produtos", href: "/chatbot-demo" }, // all product pages
+    { name: "Integrações", href: "#", roll: true }, // all integrations pages
+    { name: "Recursos", href: "#", roll: true, disabled: true }, // all resources pages
   ]
 
   return (
@@ -69,9 +65,11 @@ const Header = () => {
 
       <NavbarContent className="hidden gap-4 sm:flex" justify="center">
         {headerItems.map((item, index) => (
-          <NavbarItem key={`${item.name}-${index}`} className="cursor-pointer">
+          <NavbarItem key={`${item.name}-${index}`} >
             {item.roll ? (
-              <Link onClick={() => rollToItem(item.name.toLowerCase())}>{item.name}</Link>
+              <Link isDisabled={item.disabled ?? false}  
+              className={`${item.disabled ? ' cursor-not-allowed' : ' cursor-pointer'}`}
+              onClick={() => rollToItem(item.name.toLowerCase())}>{item.name}</Link>
             ) : (
               <Link isDisabled={item.disabled ?? false} href={item.href}>
                 {item.name}
@@ -82,9 +80,11 @@ const Header = () => {
       </NavbarContent>
       <NavbarContent justify="end">
         <NavbarItem>
-          <Button href="/plans" variant="solid" className="bg-[var(--color-highlight)] hover:text-white" size="lg">
-            Get Started
+          <Link href="/contact">
+          <Button variant="solid" className="bg-[var(--color-highlight)] hover:text-white" size="lg">
+            Entrar em contato
           </Button>
+          </Link>
         </NavbarItem>
       </NavbarContent>
       <NavbarMenu>
@@ -95,6 +95,7 @@ const Header = () => {
               className="w-full"
               href={item.href ?? "#"}
               size="lg"
+              {...(item.disabled && { disabled: true })}
             >
               {item.name}
             </Link>

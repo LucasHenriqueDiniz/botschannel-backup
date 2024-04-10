@@ -27,8 +27,8 @@ const PricingPage = () => {
       <div className="blob" />
       <div className="container mx-auto flex flex-col items-center justify-center space-y-8 py-20">
         <Title mode="highlight">
-          Goal-oriented pricing <br /> that scales with you
-        </Title>
+        Preços personalizados para suas metas <br /> feitos sob medida para você
+                </Title>
         <SubTitle>
           Teste o Bots Channel <strong>gratuitamente</strong> com nosso plano gratuito. <br /> Escolha o plano que
           melhor se adapta às suas necessidades.
@@ -37,22 +37,23 @@ const PricingPage = () => {
         <div className="text-center text-lg text-white">
           Já é nosso cliente? {/* @TODO - Colocar link de plano da plataforma */}
           <Link href={links.platform} className="flex items-center text-[var(--color-highlight)]">
-            View your subscription details <IoIosArrowForward />
+            Veja os detalhes do seu plano <IoIosArrowForward />
           </Link>
         </div>
-        <DetailedPlanTable columns={DefaultColumns} rows={PricingRows} title="Pricing" />
-        <DetailedPlanTable columns={DefaultColumns} rows={FundamentalsRows} title="Fundamentals" />
-        <DetailedPlanTable columns={DefaultColumns} rows={IntegrationsRows} title="Integrations" />
-        <DetailedPlanTable columns={DefaultColumns} rows={AnalyticsRows} title="Analytics" />
+        <DetailedPlanTable columns={DefaultColumns} rows={PricingRows} title="Valores" />
+        <DetailedPlanTable columns={DefaultColumns} rows={FundamentalsRows} title="Recursos" />
+        <DetailedPlanTable columns={DefaultColumns} rows={IntegrationsRows} title="Integrações" />
+        <DetailedPlanTable columns={DefaultColumns} rows={AnalyticsRows} title="Analises" />
         <DetailedPlanTable
           columns={DefaultColumns}
           rows={ProductEducationAndSupportRows}
-          title="Product Education & Support"
+          title="Educação do Produto & Suporte"
         />
-        <DetailedPlanTable columns={DefaultColumns} rows={SecurityAndComplianceRows} title="Security & Compliance" />
+        <DetailedPlanTable columns={DefaultColumns} rows={SecurityAndComplianceRows} 
+        title="Segurança & Conformidade" />
         <LinhaOndulada color="var(--color-highlight)" />
 
-        <Title mode="dark">Frequently Asked Questions</Title>
+        <Title mode="dark">Perguntas Frequentemente Perguntadas</Title>
         <FAQ />
         <div className="flex w-full flex-col items-center justify-center gap-4">
           <AvatarGroup size="lg" isBordered>
@@ -61,9 +62,9 @@ const PricingPage = () => {
             <Avatar src={normalBot.src} />
             <Avatar src={businessBot.src} />
           </AvatarGroup>
-          <h3 className="text-5xl font-bold text-white">Still have more questions?</h3>
+          <h3 className="text-5xl font-bold text-white">Continua com dúvidas?</h3>
           <p className="text-center text-2xl font-extralight text-white">
-            Contact our BotsChannel Experts <br /> to get your questions answered.
+            Entre em contato com os especialistas da BotsChannel<br /> para obter suas perguntas respondidas.
           </p>
           <Button
             href={links.contact}
@@ -71,15 +72,15 @@ const PricingPage = () => {
             variant="shadow"
             size="lg"
           >
-            Contact us
+            Entre em contato
           </Button>
         </div>
       </div>
       <Ondulado color="var(--color-highlight)" rotate />
       <div className="flex w-full flex-col items-center bg-gradient-to-b from-[var(--color-highlight)] to-[var(--color-highlight-secondary)] p-8 text-center text-lg text-white">
-        <h3 className="mb-1 text-3xl font-bold text-black">Ready to get started?</h3>
+        <h3 className="mb-1 text-3xl font-bold text-black">Pronto para começar?</h3>
         <p className="mb-4 max-w-[350px] text-black">
-          Start your today with our free plan. If you have any questions, we are here to help.
+          Começe hoje com nosso plano gratuito. Se você tiver alguma dúvida, estamos aqui para ajudar.
         </p>
         <StartTrialButton />
       </div>

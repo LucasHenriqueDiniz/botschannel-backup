@@ -44,7 +44,7 @@ const Timer = () => {
       >
         {timeLeft.days}
       </motion.span>
-      <span>days</span>
+      <span>dias</span>
       <motion.span
         key={`hours-${timeLeft.hours}`}
         initial={{ opacity: 0, y: 20 }}
@@ -54,7 +54,7 @@ const Timer = () => {
       >
         {timeLeft.hours}
       </motion.span>
-      <span>hours</span>
+      <span>horas</span>
       <motion.span
         key={`minutes-${timeLeft.minutes}`}
         initial={{ opacity: 0, y: 20 }}
@@ -64,7 +64,7 @@ const Timer = () => {
       >
         {timeLeft.minutes}
       </motion.span>
-      <span>minutes</span>
+      <span>minutos</span>
       <motion.span
         key={`seconds-${timeLeft.seconds}`}
         initial={{ opacity: 0, y: -20 }}
@@ -74,7 +74,7 @@ const Timer = () => {
       >
         {timeLeft.seconds}
       </motion.span>
-      <span>seconds</span>
+      <span>segundos</span>
     </div>
   )
 }

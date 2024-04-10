@@ -19,7 +19,7 @@ const ChatBotDemo = () => {
     <>
       <section className="max-w-screen w-full overflow-hidden">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-8 pb-10 pt-20">
-          <Title>See Bots Channel in action</Title>
+          <Title>Veja o Bots Channel em ação</Title>
           <SubTitle mode="main">
             Aprenda como o Bots Channel <br /> pode ajudar a sua empresa a crescer.
           </SubTitle>
@@ -30,7 +30,7 @@ const ChatBotDemo = () => {
       <section className="max-w-screen w-full overflow-hidden">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-8 pb-10 pt-20">
           <Title>Por que escolher o Bots Channel?</Title>
-          <SubTitle mode="main">Start your free trial today and see how Bots Channel can help you grow.</SubTitle>
+          <SubTitle mode="main">Comece sua avaliação gratuita hoje e veja como o Bots Channel pode ajudar você a crescer.</SubTitle>
         </div>
         <WhyUs />
       </section>
@@ -39,7 +39,7 @@ const ChatBotDemo = () => {
       </div>
       <section className="max-w-screen w-full overflow-hidden">
         <div className="container mx-auto flex flex-col items-center justify-center space-y-8 pb-5 pt-10">
-          <Title>Ready to get started?</Title>
+          <Title>Pronto para começar?</Title>
           <SubTitle mode="main">
             Não importa qual etapa do seu negócio
             <br /> o Bots Channel pode te ajudar

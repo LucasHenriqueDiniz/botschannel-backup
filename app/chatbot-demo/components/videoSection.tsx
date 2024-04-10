@@ -59,9 +59,14 @@ const VideoSection = () => {
                 <h3 className="max-w-2xl text-3xl font-light">Transcrição do vídeo</h3>
               </div>
               <p className="text-start text-gray-500">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam at nisl et risus ultrices consectetur.
-                Donec nec semper eros. Nullam at nisl et risus ultrices consectetur. Donec nec semper eros. Nullam at
-                nisl et risus ultrices consectetur. Donec nec semper eros.
+                Olá, eu sou o Lucas CTO e CO-Founder do Bots Channel, e hoje eu vou te mostrar como você pode criar um
+                chatbot de atendimento ao cliente gratuiamente. Vamos lá! Primeiro, acesse a nossa plataforma ou o nosso site
+                e entre em contato conosco. Depois, você vai receber um e-mail com um link para a nossa plataforma. Clique
+                nesse link e faça o login. Pronto! Agora você pode criar o seu chatbot de atendimento ao cliente. O chatbot 
+                ja vem montado personalizado para o seu negócio de acordo com as informações que você nos passou. Você pode
+                personalizar o chatbot como quiser e adicionar mais funcionalidades. E o melhor de tudo, usando o plano gratuito
+                você pode testar o chatbot sem custo algum. Então, o que você está esperando? Crie o seu chatbot de atendimento
+                ao cliente agora mesmo!
               </p>
             </motion.div>
           </div>

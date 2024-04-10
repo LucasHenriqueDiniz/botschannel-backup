@@ -36,108 +36,107 @@ interface PlanCardProps {
   instalationPrice: number | null
   features: feature[]
   mostPopular: boolean
-  enterprice: boolean
+  enterprise: boolean
 }
 
 const plans = [
   {
-    title: "FREE",
-    description: "Get Started with Powerful Automation",
-    image: <Image src={Free} alt="Free" height={125} quality={100} />,
+    title: "GRÁTIS",
+    description: "Creça com o Bots Channel sem custos iniciais",
+    image: <Image src={Free} alt="Grátis" height={125} quality={100} />,
     priceAnual: 0,
     priceMounthly: 0,
     instalationPrice: 350,
     features: [
       {
-        feature: "Automated Workflows",
-        description: "Reduce manual tasks and streamline customer interactions with pre-built workflows.",
+        feature: "Fluxos de Trabalho Automatizados",
+        description: "Reduza tarefas manuais e otimize interações com clientes com fluxos de trabalho pré-construídos.",
       },
       {
-        feature: "Basic Analytics",
-        description: "Track key metrics like chat volume and user engagement to improve your strategy.",
+        feature: "Análises Básicas",
+        description: "Acompanhe métricas chave como volume de chat e engajamento do usuário para melhorar sua estratégia.",
       },
       {
-        feature: "Limited Multi-Channel Support",
-        description: "Manage basic customer interactions through WhatsApp and Webchat.",
+        feature: "Suporte Multicanal Limitado",
+        description: "Gerencie interações básicas com clientes através do WhatsApp e Webchat.",
       },
     ],
     mostPopular: false,
-    enterprice: false,
+    enterprise: false,
   },
   {
-    title: "STARTER",
-    description: "Scale Up Your Customer Support",
-    image: <Image src={Starter} alt="Starter" height={125} quality={100} />,
-    priceAnual: 2750, // Assuming annual price is 12 * monthly price
+    title: "INICIAL",
+    description: "Aumente o Suporte ao Cliente",
+    image: <Image src={Starter} alt="Inicial" height={125} quality={100} />,
+    priceAnual: 2750, // Assumindo preço anual é 12 * preço mensal
     priceMounthly: 250,
     instalationPrice: 350,
     features: [
       {
-        feature: "Multi-Agent Collaboration",
-        description: "Seamlessly assign chats and collaborate with your team to resolve issues faster.",
+        feature: "Colaboração Multi-Agentes",
+        description: "Atribua chats e colabore com sua equipe para resolver problemas mais rapidamente.",
       },
       {
-        feature: "Advanced Analytics",
-        description: "Gain deeper insights into customer behavior with detailed reporting and data visualization.",
+        feature: "Análises Avançadas",
+        description: "Obtenha insights mais profundos sobre o comportamento do cliente com relatórios detalhados e visualização de dados.",
       },
       {
-        feature: "Chat Routing & Automation",
-        description: "Route chats to the right agent based on skills and automate repetitive tasks.",
+        feature: "Roteamento e Automação de Chat",
+        description: "Encaminhe chats para o agente certo com base em habilidades e automatize tarefas repetitivas.",
       },
     ],
     mostPopular: true,
-    enterprice: false,
+    enterprise: false,
   },
   {
-    title: "PROFESSIONAL",
-    description: "Powerhouse Solution for Growing Businesses",
-    image: <Image src={Professional} alt="Professional" height={125} quality={100} />,
-    priceAnual: 8250, // Assuming annual price is 12 * monthly price - 1 month free
+    title: "PROFISSIONAL",
+    description: "Solução Poderosa para Negócios em Crescimento",
+    image: <Image src={Professional} alt="Profissional" height={125} quality={100} />,
+    priceAnual: 8250, // Assumindo preço anual é 12 * preço mensal - 1 mês grátis
     priceMounthly: 750,
     instalationPrice: 350,
     features: [
       {
-        feature: "Customizable Chatbots",
-        description: "Build chatbots tailored to your needs to answer FAQs, collect leads, and qualify prospects.",
+        feature: "Chatbots Customizáveis",
+        description: "Crie chatbots adaptados às suas necessidades para responder perguntas frequentes, capturar leads e qualificar prospectos.",
       },
       {
-        feature: "Integrations & APIs",
-        description: "Connect with your CRM, marketing automation tools, and other business applications.",
+        feature: "Integrações & APIs",
+        description: "Conecte-se ao seu CRM, ferramentas de automação de marketing e outras aplicações comerciais.",
       },
       {
-        feature: "Advanced Security & Compliance",
-        description: "Ensure data security with additional security features and compliance certifications.",
+        feature: "Segurança e Conformidade Avançadas",
+        description: "Garanta segurança de dados com recursos adicionais de segurança e certificações de conformidade.",
       },
     ],
     mostPopular: false,
-    enterprice: false,
+    enterprise: false,
   },
   {
-    title: "BUSINESS",
-    description: "High-Volume Support for Enterprise Needs",
-    image: <Image src={Business} alt="Business" height={125} quality={100} />,
-    priceAnual: null, // Price on request
-    priceMounthly: null, // Price on request
-    instalationPrice: null, // Price on request'
+    title: "CORPORATIVO",
+    description: "Suporte de Alto Volume para Necessidades Empresariais",
+    image: <Image src={Business} alt="Corporativo" height={125} quality={100} />,
+    priceAnual: null, // Preço sob consulta
+    priceMounthly: null, // Preço sob consulta
+    instalationPrice: null, // Preço sob consulta
     features: [
       {
-        feature: "Dedicated Account Management",
-        description: "Receive personalized support and guidance from our team to optimize your chat strategy.",
+        feature: "Gestão de Conta Dedicada",
+        description: "Receba suporte personalizado e orientação de nossa equipe para otimizar sua estratégia de chat.",
       },
       {
-        feature: "Enterprise-Grade Scalability",
-        description: "Handle high chat volumes seamlessly with our robust infrastructure.",
+        feature: "Escalabilidade de Nível Empresarial",
+        description: "Lide com altos volumes de chat com facilidade com nossa infraestrutura robusta.",
       },
       {
-        feature: "Custom SLAs & Support",
-        description: "Define service level agreements and get priority support for critical issues.",
+        feature: "Acordos de Nível de Serviço Personalizados e Suporte",
+        description: "Defina acordos de nível de serviço e obtenha suporte prioritário para questões críticas.",
       },
     ],
     mostPopular: false,
-    enterprice: true,
+    enterprise: true,
   },
 ]
-
 const PlanCard = ({
   title,
   description,
@@ -147,13 +146,16 @@ const PlanCard = ({
   features,
   mostPopular,
   instalationPrice,
-  enterprice,
+  enterprise,
 }: PlanCardProps) => {
   return (
     <Card
       shadow="sm"
       isPressable
-      onPress={() => console.log("item pressed")}
+      onClick={() => {
+        window.parent.location.href = "/contact"
+      } }
+
       className={`overflow-visible bg-white transition 
       duration-300 ease-in-out hover:-translate-y-2 hover:scale-105 hover:text-blue-950 hover:shadow-lg dark:bg-[var(--color-background)] dark:text-white
       ${mostPopular && "border-2 border-[var(--color-highlight)] dark:border-[var(--dark-color-primary)]"} `}
@@ -161,7 +163,7 @@ const PlanCard = ({
       {mostPopular && (
         <CardHeader className="relative flex items-center justify-center space-x-2 p-0">
           <div className="text-md absolute -top-4 rounded-full bg-[var(--color-highlight)] px-4 py-1 font-bold uppercase text-[var(--color-primary)] dark:bg-[var(--dark-color-primary)] dark:text-white">
-            Most Popular
+            Mais popular
           </div>
         </CardHeader>
       )}
@@ -180,28 +182,28 @@ const PlanCard = ({
         </div>
 
         <div className="flex h-[175px] flex-col items-center justify-center space-y-2 px-4">
-          {enterprice ? (
+          {enterprise ? (
             <>
               <Button
-                onClick={() => console.log("button clicked")}
+                href="/contact"
                 as={"a"}
                 className="w-full text-lg"
                 variant="bordered"
               >
-                Contact Us
+                Entre em contato
               </Button>
 
               <div className="flex items-center justify-center text-center">
-                <div className="text-md font-bold dark:text-white">Fixed-price contract with annual billing</div>
+                <div className="text-md font-bold dark:text-white">Preço fixo por contrato com pagamento anual</div>
               </div>
-
+                
               <Button
-                onClick={() => console.log("button clicked")}
+                href="/contact"
                 as={"a"}
                 variant="light"
                 className="flex items-center gap-2 text-gray-500 hover:text-[var(--color-primary)] dark:text-gray-400 dark:hover:text-[var(--dark-color-primary)]"
               >
-                <p>Learn more</p>
+                <p>Saiba mais</p>
                 <IoIosArrowForward />
               </Button>
             </>
@@ -216,17 +218,17 @@ const PlanCard = ({
                       <div className="self-end text-gray-500 dark:text-gray-400">/mês</div>
                     </div>
                     <div className="flex items-center justify-center space-x-2">
-                      <div className="text-sm font-light dark:text-white">billing annually</div>
+                      <div className="text-sm font-light dark:text-white">Pagos anualmente</div>
                     </div>
                   </div>
 
                   <div className="flex items-center justify-center space-x-2">
-                    <div className="text-lg font-bold dark:text-white">or R$ {priceMounthly} monthly</div>
+                    <div className="text-lg font-bold dark:text-white">ou R$ {priceMounthly} por més</div>
                   </div>
                 </>
               ) : (
                 <div className="flex items-center justify-center space-x-2">
-                  <div className="text-6xl font-bold dark:text-white">FREE!</div>
+                  <div className="text-6xl font-bold dark:text-white">Grátis!</div>
                 </div>
               )}
             </>
@@ -234,7 +236,7 @@ const PlanCard = ({
         </div>
         {instalationPrice && instalationPrice > 0 && (
           <div className="flex items-center justify-center space-x-2 text-center">
-            <div className="text-xs dark:text-white">One-time installation fee of R$ {instalationPrice}</div>
+            <div className="text-xs dark:text-white">Valor único de instação de R$ {instalationPrice}</div>
           </div>
         )}
         <Divider orientation="horizontal" className="mb-0 mt-2" />
@@ -244,12 +246,12 @@ const PlanCard = ({
           {title !== "FREE" ? (
             <li className="flex items-center justify-start space-x-2 font-semibold dark:text-white">
               <CiCircleCheck className="min-w-[20px] max-w-[20px] text-[var(--color-primary)]" />
-              <div>All features from the previous plan</div>
+              <div>Todos os recursos do plano anterior</div>
             </li>
           ) : (
             <li className="flex items-center justify-start space-x-2 font-semibold dark:text-white">
               <CiCircleCheck className="min-w-[20px] max-w-[20px] text-[var(--color-primary)]" />
-              <div>Basic features</div>
+              <div>Recursos Básicos</div>
             </li>
           )}
 
@@ -285,7 +287,7 @@ export const OnlyFreePlanCard = () => {
           instalationPrice={plans[0].instalationPrice}
           features={plans[0].features}
           mostPopular={plans[0].mostPopular}
-          enterprice={plans[0].enterprice}
+          enterprise={plans[0].enterprise}
         />
       )}
     </>
@@ -304,31 +306,30 @@ export const PlansContainer = () => {
 
 export const ComparePlans = ({ defaultOpen = false }: { defaultOpen?: boolean }) => {
   const columns = [
-    { key: "feature", label: "Feature" },
-    { key: "free", label: "Free" },
-    { key: "starter", label: "Starter" },
-    { key: "professional", label: "Professional" },
-    { key: "business", label: "Business" },
-  ]
+      { key: "feature", label: "Recursos" },
+      { key: "free", label: "Grátis" },
+      { key: "starter", label: "Inicial" },
+      { key: "professional", label: "Profissional" },
+      { key: "business", label: "Corporativo" },
+    ]
 
   const rows = [
-    { key: "1", feature: "Automated Workflows", free: "✓", starter: "✓", professional: "✓", business: "✓" },
-    { key: "2", feature: "Basic Analytics", free: "✓", starter: "✓", professional: "✓", business: "✓" },
-    { key: "3", feature: "Limited Multi-Channel Support", free: "✓", starter: "✓", professional: "✓", business: "✓" },
-    { key: "4", feature: "Multi-Agent Collaboration", free: "✗", starter: "✓", professional: "✓", business: "✓" },
-    { key: "5", feature: "Advanced Analytics", free: "✗", starter: "✓", professional: "✓", business: "✓" },
-    { key: "6", feature: "Chat Routing & Automation", free: "✗", starter: "✓", professional: "✓", business: "✓" },
-    { key: "7", feature: "Customizable Chatbots", free: "✗", starter: "✗", professional: "✓", business: "✓" },
-    { key: "8", feature: "Integrations & APIs", free: "✗", starter: "✗", professional: "✓", business: "✓" },
-    { key: "9", feature: "Advanced Security & Compliance", free: "✗", starter: "✗", professional: "✓", business: "✓" },
-    { key: "10", feature: "Dedicated Account Management", free: "✗", starter: "✗", professional: "✗", business: "✓" },
-    { key: "11", feature: "Enterprise-Grade Scalability", free: "✗", starter: "✗", professional: "✗", business: "✓" },
-    { key: "12", feature: "Custom SLAs & Support", free: "✗", starter: "✗", professional: "✗", business: "✓" },
+    { key: "1", feature: "Atendimento Automatizado", free: "✓", starter: "✓", professional: "✓", business: "✓" },
+    { key: "2", feature: "Analises Básicas", free: "✓", starter: "✓", professional: "✓", business: "✓" },
+    { key: "3", feature: "Suporte Multi-Canal Limitado", free: "✓", starter: "✓", professional: "✓", business: "✓" },
+    { key: "4", feature: "Colaboração Multi-Agente", free: "✗", starter: "✓", professional: "✓", business: "✓" },
+    { key: "5", feature: "Analises Avançadas", free: "✗", starter: "✓", professional: "✓", business: "✓" },
+    { key: "6", feature: "Roteamento e Automação de Chat", free: "✗", starter: "✓", professional: "✓", business: "✓" },
+    { key: "7", feature: "Chatbots Personalizados", free: "✗", starter: "✗", professional: "✓", business: "✓" },
+    { key: "8", feature: "Integrações & APIs", free: "✗", starter: "✗", professional: "✓", business: "✓" },
+    { key: "9", feature: "Segurança e Conformidade Avançadas", free: "✗", starter: "✗", professional: "✓", business: "✓" },
+    { key: "10", feature: "Gerenciamento de Conta Dedicado", free: "✗", starter: "✗", professional: "✗", business: "✓" },
   ]
 
   return (
+    <>
     <Accordion variant="shadow" defaultExpandedKeys={defaultOpen ? ["1"] : []}>
-      <AccordionItem key="1" aria-label="Compare Plans" title="Compare Plans">
+      <AccordionItem key="1" aria-label="Compare os Planos" title="Compare os Planos">
         <Table aria-label="Compare Plans" removeWrapper className="mb-4">
           <TableHeader>
             {columns.map((column) => (
@@ -345,5 +346,14 @@ export const ComparePlans = ({ defaultOpen = false }: { defaultOpen?: boolean })
         </Table>
       </AccordionItem>
     </Accordion>
+     <div className="flex items-center justify-center space-x-2">
+      <span className="text-lg font-light text-[var(--color-highlight)]">
+      Quer saber mais sobre os planos? 
+      </span>
+      <Button href="/contact"  
+      variant="solid"
+      size="lg" className="text-[var(--color-primary)]">Veja mais detalhes</Button>
+    </div>
+    </>
   )
 }

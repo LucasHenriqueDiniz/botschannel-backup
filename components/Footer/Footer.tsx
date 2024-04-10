@@ -51,69 +51,69 @@ const Footer = () => {
         <div className="container mx-auto">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
             <div className="flex flex-col items-start justify-start gap-2">
-              <h4 className="mb-2 text-lg font-bold">Product</h4>
-              <Link href="/plans">Pricing</Link>
+              <h4 className="mb-2 text-lg font-bold">Produto</h4>
+              <Link href="/plans">Planos</Link>
               <Link href="/chatbot-demo" onClick={handleClick}>
-                Product Demo
+                Demonstração do ChatBot
               </Link>
-              <Link href="/product">Visual Builder</Link>
+              <Link href="/product">Contrutor Visual</Link>
               <Link isDisabled href="/product">
-                Dynamic Responses
-              </Link>
-              <Link isDisabled href="/product">
-                Artificial Intelligence
+                LiveChat
               </Link>
               <Link isDisabled href="/product">
-                Analytics
+                Inteligência Artificial
+              </Link>
+              <Link isDisabled href="/product">
+                Analíticas
               </Link>
             </div>
             <div className="flex flex-col items-start justify-start gap-2">
-              <h4 className="mb-2 text-lg font-bold">Solutions</h4>
+              <h4 className="mb-2 text-lg font-bold">Soluções</h4>
               <Link isDisabled href="/solutions">
                 Marketing
               </Link>
               <Link isDisabled href="/solutions">
-                Customer Support
+                Suporte ao Cliente
               </Link>
               <Link isDisabled href="/solutions">
-                Sales
+                Vendas
               </Link>
               <Tooltip content="In development" placement="top">
                 <Link className="cursor-not-allowed" href="#">
-                  Education
+                  Educação
                 </Link>
               </Tooltip>
             </div>
             <div className="flex flex-col items-start justify-start gap-2">
               <h4 className="mb-2 text-lg font-bold">Resources</h4>
-              <Link href="/resources">Help Center</Link>
-              <Link href="/resources">API & Developers</Link>
+              <Link isDisabled href="/resources">Centro de ajuda</Link>
+              <Link isDisabled href="/resources">API & Desenvolvedores</Link>
               <Link isDisabled href="/resources">
-                ChatBot Academy
+                Chatbot Academy
               </Link>
               <Link isDisabled href="/resources">
-                Blog
+                Novidades
               </Link>
               <Link isDisabled href="/resources">
-                Chatbot Best Practices
+                Chatbot Melhores Práticas
               </Link>
             </div>
             <div className="flex flex-col items-start justify-start gap-2">
-              <h4 className="mb-2 text-lg font-bold">Company</h4>
-              <Tooltip content="In development" placement="top">
+              <h4 className="mb-2 text-lg font-bold">Empresa</h4>
+              <Tooltip content="Em Desenvolvimento" placement="top">
                 <Link className="cursor-not-allowed" href="#">
-                  About Us
+                  Sobre Nós
                 </Link>
               </Tooltip>
               <Link isDisabled href="/company">
-                Partner Program
+                Programa de Parceiros
               </Link>
               <Link isDisabled href="/company">
-                Press
+                Imprensa
               </Link>
-              <Tooltip content="In development" placement="top">
+              <Tooltip content="Em Desenvolvimento" placement="top">
                 <Link className="cursor-not-allowed" href="#">
-                  Careers
+                  Carreiras
                 </Link>
               </Tooltip>
               <Link isDisabled href="/company">
@@ -124,9 +124,9 @@ const Footer = () => {
           <Divider className="my-4" />
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <p className="text-md font-bold">Start today for free!</p>
+              <p className="text-md font-bold">Contrua seu ChatBot gratuitamente</p>
               <Button href="/plans" variant="solid" className="rounded-full bg-[var(--color-primary)] text-white">
-                Get Started
+                Comece Grátis
               </Button>
             </div>
             <div className="flex gap-2">
@@ -146,16 +146,16 @@ const Footer = () => {
           </div>
           <Divider className="my-4" />
           <div className="space-y-2 text-sm font-light">
-            <p className=" font-normal">© {GetCurrentYear} Bots Channel. All rights reserved.</p>
+            <p className=" font-normal">© {GetCurrentYear} Bots Channel. Todos os Direitos Reservados.</p>
             <p>
-              We use cookies and similar technologies to enhance your interactions with our website and Services,
-              including when you reach out to us on chat. This comprises traffic analysis, delivering personalized
-              content, and supporting our marketing efforts. By accessing our website, interacting with our Services,
-              you agree to let us and our partners employ cookies and related technologies on your computer or devices.
-              Click the Cookies Policy to check how you can control the use of cookies through your device. To
-              understand how we process your data, including through cookies, and interactions with us, please read our
-              Privacy Policy.
-            </p>
+  Utilizamos cookies e tecnologias semelhantes para aprimorar suas interações com nosso site e Serviços,
+  inclusive quando você entra em contato conosco pelo chat. Isso inclui análise de tráfego, entrega de conteúdo personalizado
+  e suporte aos nossos esforços de marketing. Ao acessar nosso site, interagir com nossos Serviços,
+  você concorda em nos permitir e permitir que nossos parceiros usem cookies e tecnologias relacionadas em seu computador ou dispositivos.
+  Clique na Política de Cookies para verificar como você pode controlar o uso de cookies por meio do seu dispositivo. Para
+  entender como processamos seus dados, inclusive por meio de cookies, e interações conosco, por favor, leia nossa
+  Política de Privacidade.
+</p>
           </div>
         </div>
       </footer>

@@ -7,66 +7,71 @@ import { IoIosArrowDown } from "react-icons/io"
 
 const FAQ = () => {
   const initialFAQ = [
-    {
-      question: "What is a paid chat?",
-      answer:
-        "It’s a chat that contains at least one successful interaction between the user and the chatbot. You’ll never pay for spam chats.",
-    },
-    {
-      question: "How many chatbots can I create?",
-      answer:
-        "You can create as many chatbots as you need, but the number of active bots depends on your pricing plan.",
-    },
-    {
-      question: "How can I get an invoice?",
-      answer: "We’ll email you an invoice at the provided email address after each successful payment.",
-    },
-    {
-      question: "Can I use ChatBot on several websites?",
-      answer: "Yes, you can use your chatbots on multiple websites.",
-    },
-    {
-      question: "What payment forms do you accept?",
-      answer: "We accept major credit cards including Visa, Mastercard, American Express, and Discover.",
-    },
-    {
-      question: "Is there any contract required?",
-      answer: "No, there are no contracts or hidden fees. You can cancel anytime.",
-    },
-    {
-      question: "What happens after my trial ends?",
-      answer:
-        "You lose access to your ChatBot dashboard. However, your data and setup remain intact and safe. To log in to ChatBot again, you need to provide your credit card details.",
-    },
-    {
-      question: "Do I need to provide my credit card details to register?",
-      answer:
-        "We don’t require your credit card details to start your free trial. We’ll need them when your trial is over and you decide to upgrade to a paid plan. You can unsubscribe anytime.",
-    },
-    {
-      question: "What is a Story?",
-      answer:
-        "It’s a conversation scenario between the chatbot and your users. One Story can be assigned to multiple chatbots on your website and messaging platforms including Facebook Messenger, Slack, or LiveChat.",
-    },
-    {
-      question: "Can I respond to chats that are handled by my chatbot?",
-      answer:
-        "Yes. A chatbot can transfer a chat to a human agent or create a ticket when you use the LiveChat integration.",
-    },
-    {
-      question: "What languages does ChatBot support?",
-      answer: "ChatBot lets you build bots in any language, but the ChatBot app is available only in English.",
-    },
-    {
-      question: "Where do you store data?",
-      answer: "ChatBot stores its customers’ information in a data center located near Dublin (Ireland).",
-    },
-    {
-      question: "Do you provide tips on how to create a chatbot?",
-      answer:
-        "We provide Help Center materials, videos, and the Chatbot Best Practices Guide, which can help you create well-optimized chatbots.",
-    },
-  ]
+     {
+       question: "O que é um chat pago?",
+       answer:
+         "É um chat que contém pelo menos uma interação bem-sucedida entre o usuário e o chatbot. Você nunca pagará por chats de spam.",
+     },
+     {
+       question: "Como funciona o plano gratuito?",
+       answer:
+         "O plano gratuito permite que você use o ChatBot com um número limitado de chats. Você pode usá-lo por tempo ilimitado.",
+     },
+     {
+       question: "Posso alterar meu plano posteriormente?",
+       answer: "Sim, você pode alterar seu plano a qualquer momento. Você pode fazer upgrade ou downgrade do seu plano.",
+     },
+     {
+       question: "Como posso obter uma fatura?",
+       answer: "Enviaremos uma fatura para o endereço de e-mail fornecido após cada pagamento bem-sucedido.",
+     },
+     {
+       question: "Posso usar o ChatBot em vários websites?",
+       answer: "Sim, você pode usar seus chatbots em vários websites.",
+     },
+     {
+       question: "Quais formas de pagamento vocês aceitam?",
+       answer: "Aceitamos principais cartões de crédito incluindo Visa, Mastercard, American Express e Discover.",
+     },
+     {
+       question: "É necessário algum contrato?",
+       answer: "Sim e não. Você pode usar o ChatBot sem um contrato, mas precisa concordar com nossos Termos de Serviço.",
+     },
+     {
+       question: "O que acontece se eu exceder o limite de chats?",
+       answer:
+     "Se você exceder o limite de chats, será cobrado por cada chat adicional de acordo com seu plano de preços.",
+     },
+     {
+       question: "Preciso fornecer os detalhes do meu cartão de crédito para me registrar?",
+       answer:
+     "Sim, você precisa fornecer seu cartão de crédito para o plano GRATUITO. No entanto, você não será cobrado até decidir fazer upgrade para um plano pago.",
+     },
+     {
+       question: "O que é uma Story?",
+       answer:
+         "É um cenário de conversa entre o chatbot e seus usuários. Uma Story pode ser atribuída a vários chatbots em seu website e plataformas de mensagens incluindo Facebook Messenger, Slack ou LiveChat.",
+     },
+     {
+       question: "Posso responder aos chats que são tratados pelo meu chatbot?",
+       answer:
+     `Sim, você pode assumir a conversa a qualquer momento. Você também pode configurar uma notificação para ser informado quando o chatbot não puder lidar com a conversa.`,
+   },
+     {
+       question: "Quais idiomas o chatbot da Bots Channel suporta?",
+       answer: "O ChatBot permite que você construa bots em qualquer idioma, e você pode usar vários idiomas em um único chatbot.",
+     },
+     {
+       question: "Onde você armazena os dados?",
+       answer: "O Bots Channel armazena dados na nuvem. Usamos Amazon Web Services (AWS) para garantir a segurança dos dados.",
+     },
+     {
+       question: "Vocês fornecem dicas sobre como criar um chatbot?",
+       answer:
+         "Nós fornecemos materiais do Centro de Ajuda, vídeos e o Guia de Melhores Práticas do Chatbot, que podem ajudá-lo a criar chatbots bem otimizados.",
+     },
+   ]
+   
 
   const [isOpen, setIsOpen] = useState(false)
   const maxVisibleItems = 6 // Adjust this to control the number of FAQs initially shown
@@ -106,7 +111,7 @@ const FAQ = () => {
         className="mt-4 rounded-lg px-4 py-2 text-white focus:outline-none"
         onClick={toggleShowMore}
       >
-        {isOpen ? "Show less questions" : "Show more questions"}
+        {isOpen ? "Esconder Perguntas" : "Mostrar Mais Perguntas"}
         <IoIosArrowDown className={`ml-2 ${isOpen ? "rotate-180 transform" : ""}`} />
       </Button>
       <LinhaOndulada color="var(--color-highlight)" />
